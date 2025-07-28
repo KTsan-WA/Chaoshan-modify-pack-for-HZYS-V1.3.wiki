@@ -3,7 +3,7 @@
 原项目：[https://github.com/DSP-8192/HuoZiYinShua DSP-8192/HuoZiYinShua]
 
 ==起源==
-在2024年11月1日（编写日期）以前，我就已经看过[https://space.bilibili.com/6010845/ 五洋道河湾桥]（X/Twitter: [https://x.com/bayridge_lingx @bayridge_lingx]）和[https://space.bilibili.com/19888761 百事兄]制作的几个奇异搞笑的活字印刷作品。由于一个一个字拼起来很麻烦，所以我立马就想到了DSP-8192制作的活字印刷离线版项目，并开始着手制作潮汕语音包。在7月份中旬，我将一部分单字素材发给了河湾桥，接着在7月27日，河湾桥完善了所有的汉语音节。
+在2024年11月1日（编写日期）以前，我就已经看过[https://space.bilibili.com/6010845/ 五洋道河湾桥]（X/Twitter: [https://x.com/bayridge_lingx @bayridge_lingx]）和[https://space.bilibili.com/19888761 百事兄]制作的几个奇异搞笑的活字印刷作品。由于一个一个字拼起来很麻烦，所以我立马就想到了DSP-8192制作的活字印刷离线版项目，并开始着手制作潮汕语音包。在7月份中旬，我将一部分单字素材发给了河湾桥，接着在7月27日，在各位大兄大姐大婶小叔小公小嫲的支持下，河湾桥完善了所有的汉语音节。
 
 ==鸣谢==
 *[https://space.bilibili.com/6010845/ 五洋道河湾桥]（X/Twitter: [https://x.com/bayridge_lingx @bayridge_lingx]）
@@ -11,6 +11,8 @@
 *[https://space.bilibili.com/46850499 皮革厂昊哥]
 *[https://space.bilibili.com/3546377447540815 温得菈酷慕233]
 *[https://github.com/DSP-8192 DSP-8192]（软体原作者）
+* 萳苝
+* 二三人
 *其他各位制作潮汕活字印刷的大兄大姐大婶小叔小公小嫲
 
 ==友情链接==
